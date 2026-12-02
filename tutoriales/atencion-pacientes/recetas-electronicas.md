@@ -1,11 +1,11 @@
 ---
 title: Recetas electrónicas
 description: Cómo preparar tu cuenta y registrar recetas electrónicas y otras prescripciones desde SiTu
-published: false
-date: 2026-12-02T00:00:00.000Z
-tags: recetas, prescripciones, mi cuenta, matrícula, demanda
+published: true
+date: 2026-12-02T19:45:23.540Z
+tags: demanda, recetas, prescripciones, mi cuenta, matrícula
 editor: markdown
-dateCreated: 2026-12-02T00:00:00.000Z
+dateCreated: 2026-12-02T18:52:05.501Z
 ---
 
 # Recetas electrónicas

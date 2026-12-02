@@ -1,9 +1,9 @@
 ---
-title: catalogo_coberturas
-description: 
+title: Catálogo de Coberturas
+description: Como validar el catalogo de coberturas y asociacion de PUCO
 published: true
-date: 2026-12-01T16:59:13.674Z
-tags: 
+date: 2026-12-02T18:10:47.107Z
+tags: coberturas, financiadores
 editor: markdown
 dateCreated: 2026-12-01T16:59:07.671Z
 ---

@@ -2,7 +2,7 @@
 title: Recuperar contraseña
 description: Pasos para poder recuperar la cuenta si te olvidaste la contraseña.
 published: true
-date: 2026-06-24T20:41:40.791Z
+date: 2026-12-02T18:03:43.762Z
 tags: cuenta, contraseña, password
 editor: markdown
 dateCreated: 2026-06-24T20:37:03.487Z

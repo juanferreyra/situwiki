@@ -2,7 +2,7 @@
 title: Menú princial
 description: Presentamos las distintas interacciones que se pueden realizar en la pantalla principal de SiTu
 published: true
-date: 2024-05-31T15:32:36.371Z
+date: 2026-12-02T18:02:30.614Z
 tags: 
 editor: markdown
 dateCreated: 2024-05-29T17:23:13.777Z

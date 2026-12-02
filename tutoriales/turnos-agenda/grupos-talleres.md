@@ -35,6 +35,8 @@ Las tres pantallas empiezan igual: **Paso 1**, elegí el grupo con el **check ve
    <!-- CAPTURA: calendario del grupo con las franjas de colores -->
 
 3. En **Buscar paciente**, buscá a cada paciente y hacé clic en él para agregarlo. SiTu consulta su cobertura en el PUCO automáticamente.
+
+   Si el grupo permite repetir sesiones, al lado de cada paciente agregado aparece el campo **Sesiones**: indicá cuántas sesiones semanales seguidas querés asignarle (mismo día y franja). Las semanas con feriado o licencia se saltean.
 4. En **Pacientes del grupo** ves tres listas: **Ya asignados**, **A asignar** (los que acabás de agregar) y **A cancelar**.
 5. Para sacar a un paciente que ya estaba asignado, hacé clic en su botón **Cancelar turno**. Pasa a la lista **A cancelar**.
 6. Hacé clic en **Guardar cambios del grupo**. Aparece el mensaje *"Grupo asignado."*

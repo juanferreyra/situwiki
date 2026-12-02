@@ -75,7 +75,8 @@ Guías para quienes administran SiTu en la institución.
 - [Administración de usuarios](/tutoriales/administracion/usuarios)
 - [Permisos y grupos](/tutoriales/administracion/permisos)
 - [Catálogo de coberturas](/tutoriales/administracion/catalogo-coberturas)
-- *Próximamente:* profesionales, especialidades y subespecialidades, servicios, agendas, feriados y licencias, camas y sectores físicos.
+- [Ausencias y días festivos](/tutoriales/administracion/ausencias-feriados)
+- *Próximamente:* profesionales, especialidades y subespecialidades, servicios, agendas (consultorios), camas y sectores físicos.
 
 ---
 

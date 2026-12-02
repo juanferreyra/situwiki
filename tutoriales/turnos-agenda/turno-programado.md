@@ -76,7 +76,7 @@ Si un turno reservado no se asigna antes de su fecha, SiTu lo elimina automátic
 | *"Debe seleccionar un consultorio antes de continuar."* | Hacé clic en el check verde de un consultorio. |
 | *"Debe seleccionar una fecha y horario disponibles."* | Elegí una fecha del calendario y un horario **Disponible**. |
 | *"El paciente ya tiene un turno asignado para el consultorio seleccionado el ..."* | El paciente ya tiene un turno pendiente en ese consultorio. Usá ese turno o cancelalo antes de dar otro. |
-| No aparecen fechas en el calendario | El consultorio no tiene agenda abierta para esos días, o los días están bloqueados por licencia o feriado. Consultá con el administrador. |
+| No aparecen fechas en el calendario | El consultorio no tiene agenda abierta para esos días, o los días están bloqueados por licencia o feriado (ver [Ausencias y días festivos](/tutoriales/administracion/ausencias-feriados)). Consultá con el administrador. |
 | *"No se pudo determinar el centro de su sesión..."* | Volvé a elegir el centro en la barra superior e intentá de nuevo. |
 | No veo el menú **Asignar Turno** | Te falta el permiso *Puede asignar turno programado*. Consultá con el administrador. |
 

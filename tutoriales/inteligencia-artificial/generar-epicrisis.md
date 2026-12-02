@@ -1,11 +1,11 @@
 ---
 title: Generar la epicrisis con IA
 description: Cómo usar la IA para redactar el borrador de la epicrisis al alta de una internación
-published: false
-date: 2026-12-02T00:00:00.000Z
+published: true
+date: 2026-12-02T16:26:24.888Z
 tags: ia, inteligencia artificial, internación, epicrisis, alta
 editor: markdown
-dateCreated: 2026-12-02T00:00:00.000Z
+dateCreated: 2026-12-02T16:26:14.508Z
 ---
 
 # Generar la epicrisis con IA

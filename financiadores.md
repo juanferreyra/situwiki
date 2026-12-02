@@ -2,7 +2,7 @@
 title: catalogo_coberturas
 description: 
 published: true
-date: 2026-12-01T16:59:07.671Z
+date: 2026-12-01T16:59:13.674Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-01T16:59:07.671Z

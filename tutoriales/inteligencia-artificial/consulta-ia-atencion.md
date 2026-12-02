@@ -1,11 +1,11 @@
 ---
 title: Consultar a la IA sobre una atención
 description: Cómo hacer preguntas clínicas a la IA sobre el paciente que estás atendiendo
-published: false
-date: 2026-12-02T00:00:00.000Z
+published: true
+date: 2026-12-02T16:26:24.888Z
 tags: ia, inteligencia artificial, demanda, internación
 editor: markdown
-dateCreated: 2026-12-02T00:00:00.000Z
+dateCreated: 2026-12-02T16:26:09.242Z
 ---
 
 # Consultar a la IA sobre una atención

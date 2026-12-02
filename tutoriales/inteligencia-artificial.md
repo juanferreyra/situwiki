@@ -1,11 +1,11 @@
 ---
 title: Inteligencia artificial en SiTu
 description: Las 3 formas de usar la asistencia con IA en SiTu
-published: false
-date: 2026-12-02T00:00:00.000Z
+published: true
+date: 2026-12-02T16:26:24.888Z
 tags: ia, inteligencia artificial
 editor: markdown
-dateCreated: 2026-12-02T00:00:00.000Z
+dateCreated: 2026-12-02T16:26:02.260Z
 ---
 
 # Inteligencia artificial en SiTu

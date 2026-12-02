@@ -1,11 +1,11 @@
 ---
 title: Reescribir una evolución con IA
 description: Cómo usar la IA para ordenar y redactar una evolución de internación en formato PSOAP
-published: false
-date: 2026-12-02T00:00:00.000Z
+published: true
+date: 2026-12-02T16:26:23.204Z
 tags: ia, inteligencia artificial, internación, evolución
 editor: markdown
-dateCreated: 2026-12-02T00:00:00.000Z
+dateCreated: 2026-12-02T16:26:19.646Z
 ---
 
 # Reescribir una evolución con IA

@@ -94,4 +94,4 @@ Cada atención tiene una **cantidad máxima de consultas a la IA**. La define la
 
 ---
 
-**Ver también:** [Inteligencia artificial en SiTu](/tutoriales/inteligencia-artificial) · [Reescribir una evolución con IA](/tutoriales/inteligencia-artificial/reescribir-evolucion) · [Generar la epicrisis con IA](/tutoriales/inteligencia-artificial/generar-epicrisis)
+**Ver también:** [Inteligencia artificial en SiTu](/tutoriales/inteligencia-artificial/introduccion) · [Reescribir una evolución con IA](/tutoriales/inteligencia-artificial/reescribir-evolucion) · [Generar la epicrisis con IA](/tutoriales/inteligencia-artificial/generar-epicrisis)

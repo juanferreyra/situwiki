@@ -67,4 +67,4 @@ Si falta alguna, el botón aparece deshabilitado y en la ventana se muestra un a
 
 ---
 
-**Ver también:** [Inteligencia artificial en SiTu](/tutoriales/inteligencia-artificial) · [Consultar a la IA sobre una atención](/tutoriales/inteligencia-artificial/consulta-ia-atencion) · [Reescribir una evolución con IA](/tutoriales/inteligencia-artificial/reescribir-evolucion)
+**Ver también:** [Inteligencia artificial en SiTu](/tutoriales/inteligencia-artificial/introduccion) · [Consultar a la IA sobre una atención](/tutoriales/inteligencia-artificial/consulta-ia-atencion) · [Reescribir una evolución con IA](/tutoriales/inteligencia-artificial/reescribir-evolucion)

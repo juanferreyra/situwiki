@@ -1,5 +1,5 @@
 ---
-title: Administracion Usuarios
+title: Administración de usuarios
 description: 
 published: true
 date: 2026-12-02T18:07:31.106Z

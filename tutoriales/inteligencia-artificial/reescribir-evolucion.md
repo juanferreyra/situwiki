@@ -60,4 +60,4 @@ Además del texto que escribiste, SiTu le envía a la IA las **evoluciones anter
 
 ---
 
-**Ver también:** [Inteligencia artificial en SiTu](/tutoriales/inteligencia-artificial) · [Consultar a la IA sobre una atención](/tutoriales/inteligencia-artificial/consulta-ia-atencion) · [Generar la epicrisis con IA](/tutoriales/inteligencia-artificial/generar-epicrisis)
+**Ver también:** [Inteligencia artificial en SiTu](/tutoriales/inteligencia-artificial/introduccion) · [Consultar a la IA sobre una atención](/tutoriales/inteligencia-artificial/consulta-ia-atencion) · [Generar la epicrisis con IA](/tutoriales/inteligencia-artificial/generar-epicrisis)

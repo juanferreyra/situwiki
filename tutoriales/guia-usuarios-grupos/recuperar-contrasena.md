@@ -18,19 +18,19 @@ Accedé a la página de inicio de sesión del sistema.
 
 Debajo del formulario, seleccioná la opción **“¿Olvidó su contraseña? Recuperar”**.
 
-![recuperar_contraseña_paso1.png](recuperar-contraseña/recuperar_contraseña_paso1.png)
+![recuperar_contrasena_paso1.png](recuperar-contrasena/recuperar_contrasena_paso1.png)
 
 ## 2. Escribir el correo electrónico
 
 En el formulario de recuperación, ingresá el email asociado a tu cuenta.
 
-![recuperar_contraseña_paso2.png](recuperar-contraseña/recuperar_contraseña_paso2.png)
+![recuperar_contrasena_paso2.png](recuperar-contrasena/recuperar_contrasena_paso2.png)
 
 Luego presioná “Enviar código”.
 
 ## 3. Revisar la bandeja de entrada
 El sistema enviará un correo con instrucciones para restablecer la contraseña.
-![recuperar_contraseña_paso3.png](recuperar-contraseña/recuperar_contraseña_paso3.png)
+![recuperar_contrasena_paso3.png](recuperar-contrasena/recuperar_contrasena_paso3.png)
 > Revisá:
 > - Bandeja de entrada
 > - Correo no deseado o spam
@@ -54,7 +54,7 @@ En la pantalla de restablecimiento, ingresá:
   2. El código de verificación enviado por mail
   3. La nueva contraseña dos veces.
 
-![recuperar_contraseña_paso4.png](recuperar-contraseña/recuperar_contraseña_paso4.png)
+![recuperar_contrasena_paso4.png](recuperar-contrasena/recuperar_contrasena_paso4.png)
 
 > Recomendaciones:
 > Usar al menos 8 caracteres

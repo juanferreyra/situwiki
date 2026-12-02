@@ -2,7 +2,7 @@
 title: Iniciar Sessión
 description: 
 published: true
-date: 2024-05-31T15:51:00.850Z
+date: 2026-12-02T17:54:09.588Z
 tags: session, cuenta, inicio, contraseña
 editor: markdown
 dateCreated: 2024-05-31T15:49:57.103Z

@@ -1,67 +1,102 @@
 ---
-title: Catálogo de Coberturas
-description: Como validar el catalogo de coberturas y asociacion de PUCO
+title: Catálogo de coberturas
+description: Cómo validar las coberturas nuevas y unificar las duplicadas para que los reportes las cuenten una sola vez
 published: true
 date: 2026-12-02T18:10:47.107Z
-tags: coberturas, financiadores
+tags: coberturas, financiadores, obras sociales, puco, administración
 editor: markdown
 dateCreated: 2026-12-01T16:59:07.671Z
 ---
 
-# Catálogo de coberturas — bandeja de validación y unificación
+# Catálogo de coberturas
 
-Menú **ADMINISTRACIÓN → Coberturas** (`/financiadores/catalogo/`).
+El **catálogo de coberturas** es la lista de obras sociales, prepagas y demás financiadores que usa SiTu. Desde esta pantalla se revisan las coberturas nuevas que llegan automáticamente y se **unifican las duplicadas**, para que cada cobertura aparezca una sola vez en la ficha de los pacientes y en los reportes.
 
-## Problema que resuelve
+**Para quién es esta guía:** administradores con el permiso para ver o validar el catálogo (ver [Permisos y grupos](/tutoriales/administracion/permisos)).
 
-El PUCO informa cada cobertura con su propio código y denominación. Cuando el
-código no está en el catálogo (típico de las obras sociales provinciales, que no
-tienen RNOS de la Superintendencia), antes se daba de alta un financiador nuevo
-aunque ya existiera: por ejemplo `O.S.P. BUENOS AIRES (IOMA)` (origen PUCO) y
-`IOMA – INSTITUTO OBRA MEDICO ASISTENCIAL` (id 155, origen SSSALUD). Así, los
-reportes contaban dos coberturas distintas para la misma.
+**Dónde está:** menú **Administración → Coberturas**.
 
-## Cómo se evita
+## ¿Por qué aparecen coberturas pendientes?
 
-Al resolver el código que informa el PUCO (`financiadores.puco.resolver_obra_social`):
+Cuando SiTu consulta el padrón de coberturas (PUCO) para un paciente, el padrón puede informar una cobertura con un nombre o código que no está en el catálogo. Es común con las obras sociales provinciales. Por ejemplo, el padrón informa **"O.S.P. BUENOS AIRES (IOMA)"** y en el catálogo ya existe **"IOMA – Instituto Obra Médico Asistencial"**.
 
-1. Código `PUCO` ya registrado en `obra_social_codigo`.
-2. Código `RNAS` importado (comparando solo dígitos).
-3. **Sigla** de la denominación (`O.S.P. BUENOS AIRES (IOMA)` → `IOMA`) que
-   coincide con el nombre corto de **un único** financiador habilitado: se usa
-   ese y el código `PUCO` queda como **vínculo pendiente de confirmar**
-   (`obra_social_codigo.revisado = False`).
-4. Si no hay coincidencia: alta automática pendiente de validar (`origen=PUCO`,
-   `revisado=False`, `habilitado=False`).
+SiTu trata de reconocerla solo:
 
-Si el financiador encontrado fue unificado en otro, se usa el vigente.
+- **Si encuentra una cobertura con la misma sigla** (en el ejemplo, *IOMA*), la usa y deja el vínculo **para que lo confirmes**.
+- **Si no encuentra ninguna**, crea la cobertura como **pendiente de validar**. No aparece como habilitada hasta que alguien la revise.
 
-## Bandeja
+Si no se revisan, la misma obra social puede quedar registrada dos veces y los reportes la cuentan como dos coberturas distintas.
 
-| Pestaña | Qué muestra | Acciones (`change_obrasocial`) |
+## La pantalla del catálogo
+
+<!-- CAPTURA: pantalla del catálogo de coberturas con las pestañas -->
+
+Arriba a la derecha hay un **buscador** por nombre, sigla o código. La información está organizada en pestañas; cada una muestra cuántas coberturas tiene:
+
+| Pestaña | Qué muestra | Qué hacer |
 |---|---|---|
-| Pendientes de validar | Altas sin revisar, con **posible equivalente** (por sigla o por nombre parecido) y cantidad de pacientes | **Es la misma que…** (unificar) · **Es nueva** (valida y habilita) |
-| Vínculos por sigla a confirmar | Códigos vinculados automáticamente por sigla | **Es correcto** · **No corresponde** (el código pasa a una cobertura nueva pendiente, con las coberturas de pacientes que llegaron por él) |
-| Habilitadas | Coberturas aceptadas en SITU | Unificar con otra · editar en el admin |
-| Todas / Unificadas | Todo el catálogo / los duplicados ya unificados | — |
+| **Pendientes de validar** | Coberturas nuevas sin revisar, con un **posible equivalente** sugerido y la cantidad de pacientes que la tienen. | Decidir si es una cobertura nueva o si ya existía. |
+| **Vínculos por sigla a confirmar** | Coberturas que SiTu reconoció por la sigla. | Confirmar si el reconocimiento es correcto. |
+| **Habilitadas** | Las coberturas en uso. | Unificar si encontrás duplicados. |
+| **Todas** | El catálogo completo. | Consulta. |
+| **Unificadas** | Las coberturas duplicadas que ya se unificaron en otra. | Consulta. |
 
-Búsqueda por nombre, sigla o código. Permisos: `financiadores.view_obrasocial`
-para ver y `financiadores.change_obrasocial` para validar y unificar
-(registrados como Utilizables en `situr_auth.0041`).
+Al entrar, la pantalla abre directamente en **Pendientes de validar** si hay pendientes.
 
-## Unificación (`financiadores.catalogo.unificar(duplicado, destino)`)
+## Revisar una cobertura pendiente
 
-Todo lo que apunta al duplicado pasa al destino, en una transacción:
+1. Abrí la pestaña **Pendientes de validar**.
+2. Para cada cobertura, mirá la columna **Posible equivalente** y la cantidad de **Pacientes**.
 
-- códigos (`obra_social_codigo`), así las próximas consultas al PUCO resuelven
-  directo al destino;
-- coberturas de pacientes; si el paciente ya tenía vigente el destino, queda una
-  sola (se completan los datos vacíos, se conserva la verificación más reciente
-  y, si la duplicada era la principal, la que queda pasa a serlo);
-- turnos (`turno.idobra_social`), internaciones, coberturas aceptadas por
-  consultorio (sin repetir la del destino), vínculo con Recentral (si el destino
-  no tiene) y la tabla legacy `reclamo.idobrasocial`.
+   <!-- CAPTURA: pestaña "Pendientes de validar" con la columna "Posible equivalente" -->
 
-El duplicado queda deshabilitado, revisado y con `unificada_en` = destino. Como
-todos los registros quedan apuntando al mismo financiador, los reportes (Django
-y PHP) lo cuentan una sola vez sin cambios en sus consultas.
+3. Elegí una opción:
+   - **Es nueva:** la cobertura no existía en el catálogo. Confirmá el mensaje *"¿Validar ... como cobertura nueva y habilitarla?"*. La cobertura pasa a **Habilitadas**.
+   - **Es la misma que…:** la cobertura ya existía con otro nombre. Se abre la pantalla de unificación (ver más abajo).
+
+## Confirmar un vínculo por sigla
+
+1. Abrí la pestaña **Vínculos por sigla a confirmar**.
+2. Cada fila muestra el nombre **Informada por la fuente**, el **Código** y la cobertura a la que quedó **Vinculada a**.
+
+   <!-- CAPTURA: pestaña "Vínculos por sigla a confirmar" con los botones -->
+
+3. Elegí una opción:
+   - **Es correcto:** el vínculo queda confirmado. La próxima vez que el padrón informe ese código, se usará directamente esa cobertura.
+   - **No corresponde:** el reconocimiento fue un error. El código pasa a una **cobertura nueva pendiente de validar**, junto con los pacientes que la recibieron por ese código. Después revisala en **Pendientes de validar**.
+
+## Unificar dos coberturas
+
+Se llega desde **Es la misma que…** en una pendiente, o desde el botón **Unificar con otra cobertura** en una habilitada.
+
+1. Arriba se muestran los datos de la cobertura duplicada: origen, códigos y **pacientes con esta cobertura vigente**.
+2. En **¿En qué cobertura se unifica?**, elegí una de las **Sugerencias** o buscá otra en **Otra cobertura habilitada** (mínimo 3 letras del nombre o la sigla).
+
+   <!-- CAPTURA: pantalla de unificación con sugerencias y buscador -->
+
+3. Hacé clic en **Unificar** y confirmá el mensaje.
+
+Al unificar, **todo lo que tenía la cobertura duplicada pasa a la elegida**: los pacientes, sus turnos, sus internaciones y los códigos del padrón. Si un paciente ya tenía las dos, le queda una sola. La duplicada se deshabilita y pasa a la pestaña **Unificadas**. Desde ese momento, los reportes la cuentan una sola vez.
+
+> **La unificación no se puede deshacer desde la pantalla.** Antes de confirmar, verificá que las dos coberturas sean realmente la misma.
+{.is-danger}
+
+## Para tener en cuenta
+
+- Para **ver** el catálogo se necesita el permiso *Can view Cobertura*; para **validar, confirmar y unificar**, *Can change Cobertura*.
+- Revisá las pendientes con frecuencia, sobre todo las que tienen **muchos pacientes**: son las que más afectan los reportes.
+- Ante la duda entre *Es nueva* y *Es la misma que…*, buscá la cobertura en la pestaña **Todas** por su sigla o código.
+
+## Problemas frecuentes
+
+| Mensaje o situación | Qué hacer |
+|---|---|
+| No veo **Coberturas** en el menú de Administración | Te falta el permiso para ver el catálogo. Pedíselo al administrador. |
+| Veo el catálogo pero no los botones de acción | Te falta el permiso para validar (*Can change Cobertura*). |
+| *"Elegí la cobertura en la que se unifica."* | No seleccionaste ninguna cobertura de destino. Elegí una sugerencia o buscala. |
+| No encuentro la cobertura de destino en el buscador | Solo aparecen coberturas **habilitadas**. Si la que buscás está pendiente, validala primero con **Es nueva**. |
+| Unifiqué por error | Contactá al soporte de SiTu. |
+
+---
+
+**Ver también:** [Permisos y grupos](/tutoriales/administracion/permisos)

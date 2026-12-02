@@ -125,8 +125,9 @@ dateCreated: 2026-12-02T00:00:00.000Z
 
 1. Respetar la estructura y los nombres de arriba.
 2. **Actualizar el índice en `home.md`** (sección "Instructivos disponibles"). Las guías que todavía no existen se listan como *Próximamente*, sin enlace.
-3. Si se renombra o mueve, actualizar todos los enlaces que apunten a la ruta vieja y mover también la carpeta de imágenes.
-4. Verificar que no queden enlaces ni imágenes rotos:
+3. **Agregar la guía al menú de navegación de Wiki.js** (ver la sección siguiente). El menú no está en el repositorio: se edita a mano en la wiki, así que hay que avisarle a quien la administra.
+4. Si se renombra o mueve, actualizar todos los enlaces que apunten a la ruta vieja y mover también la carpeta de imágenes.
+5. Verificar que no queden enlaces ni imágenes rotos:
 
    ```bash
    python3 - <<'EOF'
@@ -142,4 +143,22 @@ dateCreated: 2026-12-02T00:00:00.000Z
    EOF
    ```
 
-5. Subir los cambios en una rama y abrir un PR contra `main`. Al hacer merge, Wiki.js los importa en la siguiente sincronización (o con **Force Sync** desde Administración → Almacenamiento → Git).
+6. Subir los cambios en una rama y abrir un PR contra `main`. Al hacer merge, Wiki.js los importa en la siguiente sincronización (o con **Force Sync** desde Administración → Almacenamiento → Git).
+
+## Menú de navegación de Wiki.js
+
+La barra lateral de la wiki usa **navegación estática** (Administración → Navegación → modo *Static Navigation*), para que los clientes vean solo los tutoriales y no todas las carpetas del repositorio. Los menús se guardan en la base de datos de Wiki.js, no en este repositorio.
+
+Estructura del menú: un **Encabezado** (*Header*) por grupo, en el mismo orden que `home.md`, y debajo un **Enlace** de tipo *Página* por guía publicada. Las guías con `published: false` se agregan recién cuando se publican.
+
+| Encabezado | Enlaces (título → página) |
+|---|---|
+| — | Inicio → `home` |
+| Primeros pasos | Iniciar sesión → `tutoriales/primeros-pasos/iniciar-sesion` · Recuperar contraseña → `tutoriales/primeros-pasos/recuperar-contrasena` · Menú principal → `tutoriales/primeros-pasos/menu-principal` · Backup nocturno → `tutoriales/primeros-pasos/backup-nocturno` |
+| Pacientes | Buscar un paciente → `tutoriales/pacientes/buscar-paciente` · Dar de alta un paciente → `tutoriales/pacientes/nuevo-paciente` · Ficha del paciente → `tutoriales/pacientes/ficha-paciente` |
+| Turnos y agenda | Tipos y estados de turno → `tutoriales/turnos-agenda/introduccion` · Turno programado → `tutoriales/turnos-agenda/turno-programado` · Confirmar llegada → `tutoriales/turnos-agenda/confirmar-turno` · Cancelar o eliminar → `tutoriales/turnos-agenda/cancelar-eliminar-turno` · Turno de demanda → `tutoriales/turnos-agenda/turno-demanda` · Grupos y talleres → `tutoriales/turnos-agenda/grupos-talleres` |
+| Atención de pacientes | Recetas electrónicas → `tutoriales/atencion-pacientes/recetas-electronicas` |
+| Inteligencia artificial | IA en SiTu → `tutoriales/inteligencia-artificial/introduccion` · Consultar a la IA → `tutoriales/inteligencia-artificial/consulta-ia-atencion` · Reescribir evolución → `tutoriales/inteligencia-artificial/reescribir-evolucion` · Generar epicrisis → `tutoriales/inteligencia-artificial/generar-epicrisis` |
+| Administración | Usuarios → `tutoriales/administracion/usuarios` · Permisos y grupos → `tutoriales/administracion/permisos` · Catálogo de coberturas → `tutoriales/administracion/catalogo-coberturas` |
+
+Los PDFs de Internación no son páginas: se enlazan desde `home.md`. Si se quieren en el menú, usar un enlace de tipo *URL externa* con la ruta `/documentos-descargas/<archivo>.pdf`.

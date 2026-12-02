@@ -39,10 +39,19 @@ Acá vas a encontrar los instructivos para usar **SiTu**, el sistema de turnos y
 - *Próximamente:* Mi cuenta (datos personales, matrícula y firma).
 
 ### Pacientes
-- *Próximamente:* buscar un paciente, dar de alta un paciente nuevo, ficha del paciente e historia clínica.
+- [Buscar un paciente](/tutoriales/pacientes/buscar-paciente)
+- [Dar de alta un paciente](/tutoriales/pacientes/nuevo-paciente)
+- [Ficha del paciente](/tutoriales/pacientes/ficha-paciente)
+- *Próximamente:* historia clínica.
 
 ### Turnos y agenda
-- *Próximamente:* asignar y confirmar turnos programados, asignar turnos por demanda, asignar grupos y talleres, pantalla llamador de atención.
+- [Turnos y agenda: tipos y estados de turno](/tutoriales/turnos-agenda/introduccion)
+- [Asignar un turno programado](/tutoriales/turnos-agenda/turno-programado)
+- [Confirmar la llegada del paciente](/tutoriales/turnos-agenda/confirmar-turno)
+- [Cancelar o eliminar un turno](/tutoriales/turnos-agenda/cancelar-eliminar-turno)
+- [Asignar un turno de demanda](/tutoriales/turnos-agenda/turno-demanda)
+- [Grupos y talleres](/tutoriales/turnos-agenda/grupos-talleres)
+- *Próximamente:* pantalla llamador de la sala de espera.
 
 ### Atención de pacientes
 - [Recetas electrónicas](/tutoriales/atencion-pacientes/recetas-electronicas)
@@ -64,7 +73,7 @@ Acá vas a encontrar los instructivos para usar **SiTu**, el sistema de turnos y
 ### Administración
 Guías para quienes administran SiTu en la institución.
 - [Administración de usuarios](/tutoriales/administracion/usuarios)
-- [Permisos](/tutoriales/administracion/permisos)
+- [Permisos y grupos](/tutoriales/administracion/permisos)
 - [Catálogo de coberturas](/tutoriales/administracion/catalogo-coberturas)
 - *Próximamente:* profesionales, especialidades y subespecialidades, servicios, agendas, feriados y licencias, camas y sectores físicos.
 

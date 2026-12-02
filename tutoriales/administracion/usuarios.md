@@ -41,7 +41,7 @@ Este instructivo está diseñado para guiar al usuario final en el proceso de al
     - En la sección **Grupos** selecciona un grupo de la izquierda y muévelo hacia la derecha con las fechas disponibles.
    ![alta_usuario_paso4.png](usuarios/alta_usuario_paso4.png)
 
-> El sistema cuenta con una serie de grupos predefinidos que luego son parametrizables segun cada requerimiento. Si desea modificar o dar de alta nuevos grupos, se puede hacer siguiendo los pasos del siguiente instructivo.
+> El sistema cuenta con una serie de grupos predefinidos que luego son parametrizables segun cada requerimiento. Si desea modificar o dar de alta nuevos grupos, se puede hacer siguiendo los pasos de [Permisos y grupos](/tutoriales/administracion/permisos).
 {.is-info}
 
 4. **Añadir Permisos especificos**

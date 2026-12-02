@@ -2,7 +2,7 @@
 title: Backup
 description: 
 published: true
-date: 2024-05-31T21:41:40.449Z
+date: 2026-12-02T18:13:38.363Z
 tags: backup, datos, informacion, respaldo
 editor: markdown
 dateCreated: 2024-05-31T21:26:05.828Z

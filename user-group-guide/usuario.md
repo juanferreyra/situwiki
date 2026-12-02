@@ -2,7 +2,7 @@
 title: Administracion Usuarios
 description: 
 published: true
-date: 2024-05-31T18:08:55.204Z
+date: 2026-12-02T18:07:31.106Z
 tags: contraseña, usuario, perfil
 editor: markdown
 dateCreated: 2024-05-31T17:39:21.476Z

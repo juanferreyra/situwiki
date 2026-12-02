@@ -18,13 +18,13 @@ Para acceder al Sistema de Gestión Hospitalaria, siga los pasos a continuación
     - En la pantalla de inicio de sesión, verá dos campos:
         - **Usuario**: Ingrese su nombre de usuario.
         - **Contraseña**: Ingrese su contraseña.
-![inicio_session.png](/inicio_session.png)
+![inicio_session.png](iniciar-session/inicio_session.png)
 
 2. **Olvidé mi Contraseña**:
     - Si olvidó su contraseña, haga clic en el enlace "¿Olvidó su contraseña?" ubicado debajo de los campos de ingreso.
-    - Siga las instrucciones para recuperar su contraseña a través de su correo electrónico registrado.
+    - Siga las instrucciones para recuperar su contraseña a través de su correo electrónico registrado siguiendo el siguiente instructivo:
+        ![Recuperar_contraseña](/tutoriales/guia-usuarios-grupos/recuperar-contraseña.md)
     
-![olvido_contraseña.png](/olvido_contraseña.png)
 
 ## Paso 2: Selección del Centro Operativo
 
@@ -37,7 +37,7 @@ Para acceder al Sistema de Gestión Hospitalaria, siga los pasos a continuación
 2. **Confirmar Selección**:
     - Haga clic en el botón "Aceptar" para acceder al sistema con el centro seleccionado.
 
-![seleccion_centro.png](/seleccion_centro.png)
+![seleccion_centro.png](iniciar-session/seleccion_centro.png)
 
 ## Consejos y Recomendaciones
 

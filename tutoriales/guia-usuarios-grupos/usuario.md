@@ -16,9 +16,9 @@ Este instructivo está diseñado para guiar al usuario final en el proceso de al
 
 1. **Iniciar Sesión y acceder administración**:
     - En la barra superior se encuentra el acceso al panel
-    	![acceso_administracion.png](/uer_group_guide/acceso_administracion.png)
+    	![acceso_administracion.png](usuario/acceso_administracion.png)
 		- El panel de administración de usuarios y grupos deberá tener los siguientes apartados
-    ![panel_administracion.png](/uer_group_guide/panel_administracion.png)
+    ![panel_administracion.png](usuario/panel_administracion.png)
     
 ## Paso 2: Crear un Nuevo Usuario
 
@@ -28,18 +28,18 @@ Este instructivo está diseñado para guiar al usuario final en el proceso de al
 2. **Añadir un Nuevo Usuario**:
     - Haz clic en +**Añadir usuario**.
     - Ingresa un **Nombre de usuario** y una **Contraseña** para el nuevo usuario. También debes seleccionar un centro asignado. Luego Haz clic en **Guardar y continuar**.
-    ![alta_usuario_paso1.png](/uer_group_guide/alta_usuario_paso1.png)
+    ![alta_usuario_paso1.png](usuario/alta_usuario_paso1.png)
     - En la siguiente pantalla completa los campos adicionales del formulario con la información del usuario (nombre completo, correo electrónico, etc.).
-    ![alta_usuario_paso2.png](/uer_group_guide/alta_usuario_paso2.png)
+    ![alta_usuario_paso2.png](usuario/alta_usuario_paso2.png)
     - Inicialmente la casilla **Activo** se encuentra marcada, este campo se utiliza para habilitar el usuario o inhabilitarlo si lo deseas en el futuro. Si deseas que el usuario tenga acceso al panel de administración, marca también **Es Staff** si aplica.
-		![alta_usuario_paso3.png](/uer_group_guide/alta_usuario_paso3.png)
+		![alta_usuario_paso3.png](usuario/alta_usuario_paso3.png)
 >Marcar solo Es Staff para usuarios con acceso a administración importante.
 {.is-warning}
 
 
 3. **Añadir Grupos de permisos**:
     - En la sección **Grupos** selecciona un grupo de la izquierda y muévelo hacia la derecha con las fechas disponibles.
-   ![alta_usuario_paso4.png](/uer_group_guide/alta_usuario_paso4.png)
+   ![alta_usuario_paso4.png](usuario/alta_usuario_paso4.png)
 
 > El sistema cuenta con una serie de grupos predefinidos que luego son parametrizables segun cada requerimiento. Si desea modificar o dar de alta nuevos grupos, se puede hacer siguiendo los pasos del siguiente instructivo.
 {.is-info}

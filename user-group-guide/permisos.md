@@ -2,7 +2,7 @@
 title: Permisos en Situ
 description: 
 published: true
-date: 2025-09-25T15:29:27.276Z
+date: 2026-12-02T18:08:10.066Z
 tags: 
 editor: markdown
 dateCreated: 2025-09-25T15:19:57.826Z

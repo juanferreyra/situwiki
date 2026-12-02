@@ -24,7 +24,7 @@ Mientras el backup se está llevando a cabo, el sistema mostrará una pantalla i
 ## Mensaje en Pantalla Durante el Backup
 
 Cuando el backup se está realizando, los usuarios verán el siguiente mensaje en la pantalla:
-![backup.png](backup_img/backup.png)
+![backup.png](backup/backup.png)
 
 
 

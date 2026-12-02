@@ -206,4 +206,4 @@ El listado muestra cada receta con su **Fecha**, **Estado** y la **Atención** e
 
 ---
 
-**Ver también:** [Inteligencia artificial en SiTu](/tutoriales/inteligencia-artificial)
+**Ver también:** [Inteligencia artificial en SiTu](/tutoriales/inteligencia-artificial/introduccion)

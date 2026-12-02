@@ -61,51 +61,47 @@ Permite la planificación y gestión de feriados y licencias del personal, asegu
 Esta wiki está diseñada para ayudarlo a comprender y utilizar todas las funcionalidades de nuestro Sistema de Gestión Hospitalaria, asegurando que su centro de salud opere de manera eficiente y efectiva.
 Por favor continúe con los instructivos disponibles a necesidad. 
 
-## Instructivos Disponibles
+## Instructivos disponibles
 
-### Guías Iniciales
-- [Cómo Iniciar Sesión](/initial-guide/iniciar_session)
-- [Introducción al Menú principal](/initial-guide/menu_principal)
+### Guía inicial
+- [Iniciar sesión](/tutoriales/guia-inicial/iniciar-sesion)
+- [Menú principal](/tutoriales/guia-inicial/menu-principal)
 
-### Guías de Usuarios y Grupos
-- [Cómo Crear un Usuario](/user-group-guide/usuario)
-- [Gestión de Roles y Permisos](/user-group-guide/permisos)
+### Usuarios y grupos
+- [Administración de usuarios](/tutoriales/guia-usuarios-grupos/usuario)
+- [Roles y permisos](/tutoriales/guia-usuarios-grupos/permisos)
+- [Recuperar contraseña](/tutoriales/guia-usuarios-grupos/recuperar-contrasena)
 
-### Guías de Profesionales, Especialidades y Servicios
-- [Gestion de profesionales](/page-not-found)
-- [Gestion de Especialidades y subespecialidades](/page-not-found)
-- [Gestion de Servicios](/page-not-found)
+### Inteligencia artificial
+- [Inteligencia artificial en SiTu](/tutoriales/inteligencia-artificial/introduccion)
+- [Consultar a la IA sobre una atención](/tutoriales/inteligencia-artificial/consulta-ia-atencion)
+- [Reescribir una evolución con IA](/tutoriales/inteligencia-artificial/reescribir-evolucion)
+- [Generar la epicrisis con IA](/tutoriales/inteligencia-artificial/generar-epicrisis)
 
-### Guías de Agenda
-- [Administracion de Agendas](/page-not-found)
-- [Asignación de turnos Programados](/page-not-found)
-- [Asignación de turnos por Demanda](/page-not-found)
-- [Administracion de Feriados y Licencias](/page-not-found)
-- [Administrar pantalla llamador de atención](/page-not-found)
-- [Descarga guía de comentarios privados](/docs_download/comentarios_privados.pdf)
+### Prescripciones
+- [Recetas electrónicas](/tutoriales/prescripciones/recetas-electronicas)
 
-### Guías de Internación
+### Coberturas
+- [Catálogo de coberturas](/tutoriales/coberturas/catalogo-coberturas)
 
-- [Descargar guía formulario de atención](/docs_download/instructivo_medico_internacion.pdf)
-- [Descargar guía indicaciones médicas](/docs_download/internacion_indicaciones_medicas.pdf)
-- [Administracion de Camas](/page-not-found)
-- [Administracion de Sectores Físicos](/page-not-found)
+### Agenda
+- [Descargar guía de comentarios privados (PDF)](/documentos-descargas/comentarios_privados.pdf)
+- *Próximamente:* administración de agendas, asignación de turnos programados y por demanda, feriados y licencias, pantalla llamador de atención.
 
+### Internación
+- [Descargar guía del formulario de atención (PDF)](/documentos-descargas/instructivo_medico_internacion.pdf)
+- [Descargar guía de indicaciones médicas (PDF)](/documentos-descargas/internacion_indicaciones_medicas.pdf)
+- *Próximamente:* administración de camas y sectores físicos.
 
-### Información Técnica
+### Profesionales, especialidades y servicios
+- *Próximamente:* gestión de profesionales, especialidades y subespecialidades, y servicios.
 
-1. [Mantenimiento y Actualización](/page-not-found)
-2. [Solución de Problemas Comunes](/page-not-found)
-3. [Backup y Restauración](/technical-information/backup)
-
-## Recursos Adicionales
-
-- [FAQ - Preguntas Frecuentes](/page-not-found)
-- [Contacto y Soporte Técnico](/page-not-found)
+### Información técnica
+- [Backup y restauración](/tutoriales/informacion-tecnica/backup)
 
 ---
 
-Si tienes alguna duda o necesitas más información, no dudes en contactar con el equipo de soporte a través de la sección de [Contacto y Soporte Técnico](docs/contacto_soporte.md).
+Si tienes alguna duda o necesitas más información, no dudes en contactar con el equipo de soporte de SiTu.
 
 ¡Gracias por utilizar nuestro sistema!
 

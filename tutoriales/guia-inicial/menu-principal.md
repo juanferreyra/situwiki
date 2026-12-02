@@ -1,5 +1,5 @@
 ---
-title: Menú princial
+title: Menú principal
 description: Presentamos las distintas interacciones que se pueden realizar en la pantalla principal de SiTu
 published: true
 date: 2026-12-02T18:02:30.614Z

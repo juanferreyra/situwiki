@@ -1,5 +1,5 @@
 ---
-title: Backup
+title: Backup nocturno
 description: 
 published: true
 date: 2026-12-02T18:13:38.363Z
@@ -24,7 +24,7 @@ Mientras el backup se está llevando a cabo, el sistema mostrará una pantalla i
 ## Mensaje en Pantalla Durante el Backup
 
 Cuando el backup se está realizando, los usuarios verán el siguiente mensaje en la pantalla:
-![backup.png](backup/backup.png)
+![backup.png](backup-nocturno/backup.png)
 
 
 

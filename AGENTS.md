@@ -18,7 +18,7 @@ Es el contenido de la **wiki de SiTu** (Wiki.js 2), donde se publican los tutori
 
 - Wiki.js está conectado a este repositorio con el módulo de almacenamiento **Git**, en modo **bidireccional**, sobre la rama `main`.
 - Todo `.md` que llega a `main` se importa como página de la wiki. Lo que se edita en la wiki vuelve al repo como commit (autor "Administrator", mensajes `docs: create/update/rename ...`).
-- **La ruta del archivo es la URL de la página**, sin la extensión: `tutoriales/prescripciones/recetas-electronicas.md` → `/tutoriales/prescripciones/recetas-electronicas`. Mover o renombrar un archivo cambia la URL.
+- **La ruta del archivo es la URL de la página**, sin la extensión: `tutoriales/atencion-pacientes/recetas-electronicas.md` → `/tutoriales/atencion-pacientes/recetas-electronicas`. Mover o renombrar un archivo cambia la URL.
 - Los tutoriales se basan en el código del sistema, que está en el repositorio **`juanferreyra/turnos`** (Django en `src/django/`, PHP legado en `src/php/`). Antes de escribir una guía, leé las pantallas reales (templates, formularios, vistas y mensajes de error) para usar los nombres exactos de menús, botones y campos.
 
 ## Estructura
@@ -38,19 +38,32 @@ Ejemplo real:
 
 ```
 tutoriales/
-├── guia-inicial/
+├── primeros-pasos/
 │   ├── iniciar-sesion.md
 │   ├── iniciar-sesion/
 │   │   ├── inicio_sesion.png
 │   │   └── seleccion_centro.png
 │   ├── menu-principal.md
 │   └── menu-principal/
-├── guia-usuarios-grupos/        (usuario, permisos, recuperar-contrasena)
-├── inteligencia-artificial/     (introduccion, consulta-ia-atencion, reescribir-evolucion, generar-epicrisis)
-├── prescripciones/              (recetas-electronicas)
-├── coberturas/                  (catalogo-coberturas)
-└── informacion-tecnica/         (backup)
+└── ...
 ```
+
+### Grupos
+
+Los grupos se organizan según **lo que hace el usuario**, no según cómo está programado el sistema. El orden y los nombres de las secciones de `home.md` coinciden con estas carpetas:
+
+| Carpeta | Sección en `home.md` | Qué va acá |
+|---|---|---|
+| `primeros-pasos/` | Primeros pasos | Lo que usa cualquier usuario: iniciar sesión, recuperar contraseña, menú principal, Mi cuenta, avisos generales (backup nocturno). |
+| `pacientes/` | Pacientes | Buscar, dar de alta y editar pacientes, ficha, coberturas del paciente, historia clínica, RemediAR. |
+| `turnos-agenda/` | Turnos y agenda | Asignar y confirmar turnos (programados, demanda, grupos/talleres), llamador de sala de espera. |
+| `atencion-pacientes/` | Atención de pacientes | Formulario de atención (demanda/consultorio), evoluciones, comentarios privados, recetas electrónicas. |
+| `internacion/` | Internación | Internar, censo, evoluciones, estudios, indicaciones médicas, egreso, epicrisis. |
+| `inteligencia-artificial/` | Inteligencia artificial | Todas las funciones de IA (aunque se usen dentro de Atención o Internación). |
+| `reportes/` | Reportes | Ocupación, giro cama, turnos por centro, tiempos de espera, consumo por cobertura. |
+| `administracion/` | Administración | Tareas de administradores: usuarios, permisos, profesionales, especialidades, servicios, agendas, feriados y licencias, camas, sectores, catálogo de coberturas. |
+
+Las carpetas sin guías todavía no existen; se crean al agregar la primera guía del grupo. Si una guía no encaja en ningún grupo, consultar antes de crear uno nuevo.
 
 ### Reglas
 
@@ -91,7 +104,7 @@ dateCreated: 2026-12-02T00:00:00.000Z
 
 ### Enlaces entre páginas
 
-- Absolutos y **sin `.md`**: `[Recetas electrónicas](/tutoriales/prescripciones/recetas-electronicas)`.
+- Absolutos y **sin `.md`**: `[Recetas electrónicas](/tutoriales/atencion-pacientes/recetas-electronicas)`.
 - Un enlace no lleva `!` adelante; con `!` es una imagen.
 - No usar anclas a títulos (`#...`), porque Wiki.js genera esos identificadores a su manera. Nombrar la sección en el texto ("ver el Paso 1").
 

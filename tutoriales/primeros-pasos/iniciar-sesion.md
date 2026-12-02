@@ -23,7 +23,7 @@ Para acceder al Sistema de Gestión Hospitalaria, siga los pasos a continuación
 2. **Olvidé mi Contraseña**:
     - Si olvidó su contraseña, haga clic en el enlace "¿Olvidó su contraseña?" ubicado debajo de los campos de ingreso.
     - Siga las instrucciones para recuperar su contraseña a través de su correo electrónico registrado siguiendo el siguiente instructivo:
-        [Recuperar contraseña](/tutoriales/guia-usuarios-grupos/recuperar-contrasena)
+        [Recuperar contraseña](/tutoriales/primeros-pasos/recuperar-contrasena)
     
 
 ## Paso 2: Selección del Centro Operativo
